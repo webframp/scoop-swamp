@@ -1,12 +1,12 @@
 {
-    "version": "20261217.200607.0-sha.09a7a1e8",
+    "version": "20261217.233314.0-sha.096bf2ae",
     "description": "Deterministic automation for AI agents: a CLI for reviewable, shareable operational workflows",
     "homepage": "https://github.com/swamp-club/swamp",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/swamp-club/swamp/releases/download/v20261217.200607.0-sha.09a7a1e8/swamp-windows-x86_64.zip",
-            "hash": "9be3a479701727acaefb9e5b931ea919d4f3adc77e62fb35b668660a43baee09"
+            "url": "https://github.com/swamp-club/swamp/releases/download/v20261217.233314.0-sha.096bf2ae/swamp-windows-x86_64.zip",
+            "hash": "2ebc893e143558785dedc826466ac3838e66ebf651406c7ca91c0142db5c0e52"
         }
     },
     "bin": "swamp.exe",
